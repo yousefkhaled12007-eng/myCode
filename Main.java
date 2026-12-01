@@ -473,7 +473,7 @@ class devises extends Product {
 
 }
 
-public class Main {
+public class project4{
     public static void main(String[] args) {
         while (true) {
             Product.process();
